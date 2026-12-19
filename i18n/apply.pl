@@ -65,7 +65,24 @@ if (-f $cs) {
     }
 }
 
-# 特例 2：小部件按钮文字 + 桌面快捷方式的标签
+# 特例 2：改用独立包名，和官方版共存
+my $bg = "$root/app/build.gradle.kts";
+if (-f $bg) {
+    open my $fh, '<:encoding(UTF-8)', $bg or die;
+    local $/;
+    my $s = <$fh>;
+    close $fh;
+    my $before = $s;
+    $s =~ s/applicationId = "com\.raikaai\.app"/applicationId = "com.raikaai.app.zh"/;
+    if ($s ne $before) {
+        open my $o, '>:encoding(UTF-8)', $bg or die;
+        print $o $s;
+        close $o;
+        print "patched applicationId -> com.raikaai.app.zh\n";
+    }
+}
+
+# 特例 3：小部件按钮文字 + 桌面快捷方式的标签
 my $wg = "$root/app/src/main/res/layout/widget_raikaai.xml";
 if (-f $wg) {
     open my $fh, '<:encoding(UTF-8)', $wg or die;

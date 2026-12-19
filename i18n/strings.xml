@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">RaikaAI</string>
+    <string name="app_name">RaikaAI 中文</string>
     <string name="widget_description">快速问 RaikaAI</string>
     <string name="widget_config_title">小部件预填文本</string>
     <string name="widget_config_body">点小部件按钮时会自动填进聊天框的文本。留空则打开普通聊天。</string>
