@@ -1,0 +1,99 @@
+name: RaikaAI 汉化包
+
+on:
+  schedule:
+    # 每天 UTC 03:20（北京时间 11:20）检查一次上游有没有更新
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "即使已经出过这个版本也强制重出"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取汉化套件
+        uses: actions/checkout@v4
+
+      - name: 取上游源码
+        uses: actions/checkout@v4
+        with:
+          repository: kouzen-neo/raikaai
+          path: upstream
+
+      - name: 打中文补丁
+        id: patch
+        run: |
+          cp -r i18n upstream/i18n
+          perl upstream/i18n/apply.pl upstream
+          UP=$(git -C upstream rev-parse --short HEAD)
+          VERSION=$(grep -oP 'versionName = "\K[^"]+' upstream/app/build.gradle.kts | head -1)
+          DICT=$(sha256sum i18n/dict.tsv | cut -c1-8)
+          TAG="v${VERSION}-zh-${DICT}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "upstream=$UP" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "TAG=$TAG  (upstream $UP, version $VERSION)"
+
+      - name: 这套源码已经出过包就不重复构建
+        id: skip
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event.inputs.force }}" = "yes" ]; then
+            echo "force=${{ github.event.inputs.force }}, rebuilding" ; exit 0
+          fi
+          if gh release view "${{ steps.patch.outputs.tag }}" >/dev/null 2>&1; then
+            echo "skip=yes" >> "$GITHUB_OUTPUT"
+            echo "Release ${{ steps.patch.outputs.tag }} 已存在，跳过"
+          fi
+
+      - name: 装 JDK 17
+        if: steps.skip.outputs.skip != 'yes'
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: 装 Android 平台（36 + 给 37 做个替身）
+        if: steps.skip.outputs.skip != 'yes'
+        run: |
+          SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          "$SDKMANAGER" --install "platforms;android-36" "build-tools;36.0.0"
+          cp -r "$ANDROID_HOME/platforms/android-36" "$ANDROID_HOME/platforms/android-37"
+
+      - name: 放签名
+        if: steps.skip.outputs.skip != 'yes'
+        run: echo "${{ secrets.ZH_KEYSTORE_B64 }}" | base64 -d > upstream/app/release.keystore
+
+      - name: 构建 APK
+        if: steps.skip.outputs.skip != 'yes'
+        env:
+          RAIKAAI_KEYSTORE_STORE_PASSWORD: ${{ secrets.ZH_KEYSTORE_PASS }}
+          RAIKAAI_KEYSTORE_KEY_PASSWORD: ${{ secrets.ZH_KEYSTORE_PASS }}
+          RAIKAAI_KEYSTORE_KEY_ALIAS: raikaaizh
+        run: |
+          cd upstream
+          ./gradlew assembleRelease -PabiFilter=arm64-v8a --stacktrace
+
+      - name: 发 release
+        if: steps.skip.outputs.skip != 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ steps.patch.outputs.tag }}"
+          mkdir -p out
+          cp upstream/app/build/outputs/apk/release/app-arm64-v8a-release.apk "out/RaikaAI-${TAG}-arm64-v8a.apk"
+          cd out
+          sha256sum "RaikaAI-${TAG}-arm64-v8a.apk" > CHECKSUMS-sha256.txt
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" "RaikaAI-${TAG}-arm64-v8a.apk" CHECKSUMS-sha256.txt \
+            --title "RaikaAI ${TAG}（汉化）" \
+            --notes "上游 kouzen-neo/raikaai @ ${{ steps.patch.outputs.upstream }}，版本 ${TAG}。作者 RaikaAI 原版基础上只做了中文化，签名与官方不同，装之前要先卸载官方版。"

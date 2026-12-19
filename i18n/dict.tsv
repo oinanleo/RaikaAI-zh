@@ -1,0 +1,791 @@
+$totalMsgs messages	$totalMsgs 条消息
+${allPersonas.size} characters	${allPersonas.size} 个角色
+${conversations.size} conversations	${conversations.size} 个对话
+${filteredLogs.size} entries	${filteredLogs.size} 条
+${model.sizeDisplay} · Format: .litertlm	${model.sizeDisplay} · 格式：.litertlm
+${res.tokensGenerated} tokens (${res.totalDurationSec}s)	${res.tokensGenerated} token（${res.totalDurationSec} 秒）
+${servers.size} Connected Servers	已连接 ${servers.size} 个服务器
+${tool.name} failed	${tool.name} 失败
+64 hex characters…	64 位十六进制字符…
+A character's first message appears translated (tap the button for the original)	角色的第一条消息会显示译文（点按钮可看原文）
+API Base URL (Tap to copy)	API Base URL（点击复制）
+API Key (Optional)	API Key（可选）
+API key	API 密钥
+API key (optional)	API 密钥（可选）
+About	关于
+About you	关于你
+Active Downloads	正在下载
+Add MCP Server	添加 MCP 服务器
+Add server	添加服务器
+Agent	智能体
+All chat history cleared	已清空所有聊天记录
+All chats	所有对话
+All tags	所有标签
+Allow access to phone storage?	允许访问手机存储吗？
+Allow installing updates	允许安装更新
+Allows other devices on your Wi-Fi network to call this endpoint.	允许同一 Wi-Fi 下的其他设备访问这个接口。
+Also delete my files in /workspace	同时删除我在 /workspace 里的文件
+Android needs your OK first: allow RaikaAI to install apps, then come back and tap Install.	安卓需要你先同意：允许 RaikaAI 安装应用，然后回来点「安装」。
+Answers from files you add, fully on-device. Cites them as [Doc1].	基于你添加的文件作答，完全在本机运行，并以 [Doc1] 的形式引用。
+App updates	应用更新
+Appearance	外观
+Appearance, chat behavior and data	外观、聊天行为和数据
+Are you sure you want to delete '${skill.name}'? This action cannot be undone.	确定要删除「${skill.name}」吗？删了就回不来了。
+Arguments (JSON)	参数（JSON）
+Ask Raika in chat, e.g. \"install the context7 MCP\". It sets the server up in Linux and asks you first. Or tap + to add one yourself.	在聊天里跟 Raika 说，例如 \"安装 context7 MCP\"。它会在 Linux 里把服务器配好，并先问你。也可以点 + 自己添加。
+Auto-Compact	自动压缩
+Auto-Scroll During Generation	生成时自动滚动
+Automatically scrolls message feed as tokens arrive	token 陆续输出时自动滚动消息列表
+Available Remote Models (${remoteModels.size})	可用远程模型（${remoteModels.size}）
+Avatar	头像
+Avatar reference unavailable: ${it.message}	头像引用不可用：${it.message}
+Back	返回
+Back to chat	返回聊天
+Backup & Storage	备份与存储
+Balanced	均衡
+Bearer token (optional)	Bearer token（可选）
+Benchmark Target Backend	测速目标后端
+Benchmark failed: ${e.message ?: e.javaClass.simpleName}	测速失败：${e.message ?: e.javaClass.simpleName}
+Bind to all network interfaces (LAN)	绑定所有网络接口（局域网）
+Browse	浏览
+Bubbles	气泡
+CPU (Arm NEON)	CPU（Arm NEON）
+Call failed: ${it.message}	调用失败：${it.message}
+Cancel	取消
+Category	分类
+Change image	更换图片
+Character '$name' saved!	角色「$name」已保存！
+Character imported successfully!	角色导入成功！
+Character not found	找不到角色
+Character photo	角色照片
+Character prompt	角色提示词
+Characters	角色
+Characters (${allPersonas.size})	角色（${allPersonas.size}）
+Chat	聊天
+Chat Behavior	聊天行为
+Chat Memory	聊天记忆
+Chat Now	现在聊
+Chat style	聊天风格
+Check again	再检查一次
+Checking GitHub for a new version…	正在到 GitHub 检查新版本…
+Classic	经典
+Clear	清空
+Clear All	全部清空
+Clear All Chat History	清空所有聊天记录
+Clear All Conversation History	清空所有对话历史
+Clear All History?	清空所有历史？
+Clear logs	清空日志
+Clear screen	清屏
+Clear search	清除搜索
+Close	关闭
+Close Drawer	关闭侧栏
+Close profile	关闭资料
+Close tab	关闭标签页
+Code Artifacts	代码作品
+Coding / Writing	编程 / 写作
+Collapse	收起
+Collects code from replies into projects you can save, export, and preview as web pages.	把回复里的代码收进项目，可保存、导出，还能当网页预览。
+Command	命令
+Compact now	立即压缩
+Compaction	压缩
+Compaction failed: ${t.message}	压缩失败：${t.message}
+Compression failed: ${t.message}	压缩失败：${t.message}
+Context	上下文
+Context window	上下文窗口
+Continue	继续
+Continue Chat	继续聊天
+Conversations (${conversations.size})	对话（${conversations.size}）
+Copied	已复制
+Copied ${persona.name} Character JSON to clipboard!	已复制 ${persona.name} 的角色 JSON 到剪贴板！
+Copy	复制
+Copy JSON	复制 JSON
+Copy URL	复制网址
+Copy all logs	复制全部日志
+Copy code	复制代码
+Copy diagnostics	复制诊断信息
+Copy output	复制输出
+Couldn't answer: ${it.message ?: it.javaClass.simpleName}	回答失败：${it.message ?: it.javaClass.simpleName}
+Couldn't save: ${it.message}	保存失败：${it.message}
+Crash report copied	崩溃报告已复制
+Create Character Card	创建角色卡
+Create Custom Skill	创建自定义技能
+Create Skill	创建技能
+Create skill	创建技能
+Creative	创意
+Cumulative probability cutoff. Filters out low-confidence tokens.	累积概率阈值。会滤掉低置信度的 token。
+Data & Storage	数据与存储
+Decode Speed	解码速度
+Delete	删除
+Delete All	全部删除
+Delete Conversation?	删除对话？
+Delete Skill	删除技能
+Describe the character's personality, style, and rules...	描述角色的性格、说话风格和规则…
+Description	描述
+Device Storage	设备存储
+Diagnostics copied	诊断信息已复制
+Discover tools	发现工具
+Dismiss	忽略
+Displays real-time generation speed below AI messages	在 AI 消息下方显示实时生成速度
+Documents	文档
+Done	完成
+Download (${model.sizeDisplay})	下载（${model.sizeDisplay}）
+Download a preset below or import a .litertlm file.	从下面选一个预设，或导入 .litertlm 文件。
+Download started: $fileName	开始下载：$fileName
+Download update	下载更新
+Downloading ${st.label}… ${(st.progress * 100).toInt()}%	正在下载 ${st.label}… ${(st.progress * 100).toInt()}%
+Downloading ${st.release.version}…  ${mb(st.done)} / ${mb(st.total)}	正在下载 ${st.release.version}…  ${mb(st.done)} / ${mb(st.total)}
+Downloading...	正在下载…
+Edit	编辑
+Edit / Preview	编辑 / 预览
+Edit Character	编辑角色
+Edit MCP Server	编辑 MCP 服务器
+Edit Skill	编辑技能
+Edit Tags	编辑标签
+Edit tags	编辑标签
+Enable skill	启用技能
+Endpoint URL	接口地址
+Endpoint copied to clipboard	接口地址已复制到剪贴板
+Engine telemetry will appear here once the model runs.	模型跑起来后，引擎遥测会显示在这里。
+Environment update available	有可用的环境更新
+Error: ${t.message}	错误：${t.message}
+Example Dialogues (Optional)	示例对话（可选）
+Expand	展开
+Explain in 35 words why on-device AI is private and fast.	用 35 个字说说为什么端侧 AI 既私密又快。
+Export	导出
+Export All Chats (JSON)	导出所有聊天（JSON）
+Export All Conversations (${conversations.size})	导出所有对话（${conversations.size}）
+Export to Markdown	导出为 Markdown
+Exported to Downloads/RaikaAI/Skills/${exported.name}	已导出到 Downloads/RaikaAI/Skills/${exported.name}
+Extracting ${st.label}…	正在解压 ${st.label}…
+Failed	失败
+Failed to connect to remote server: ${it.message}	连接远程服务器失败：${it.message}
+Failed to encode image for remote: ${t.message}	图片传给远程前编码失败：${t.message}
+Failed to export skill	导出技能失败
+Failed to generate image: ${t.message ?: t.javaClass.simpleName}	生成图片失败：${t.message ?: t.javaClass.simpleName}
+Failed to import skill file	导入技能文件失败
+Failed to load model: ${e.message}	加载模型失败：${e.message}
+Failed: ${st.message}	失败：${st.message}
+Files	文件
+Filter logs…	筛选日志…
+Fine-Tuning Sliders	微调滑块
+Folder name (empty = no folder)	文件夹名（留空 = 不建文件夹）
+Follow-up stream interrupted: ${e.message ?: e.javaClass.simpleName}	后续流式回复中断：${e.message ?: e.javaClass.simpleName}
+Free storage space for local models	为本地模型腾出存储空间
+Full	完整
+GPU (OpenCL Snapdragon)	GPU（OpenCL 骁龙）
+GPU Acceleration	GPU 加速
+Gender: $gender	性别：$gender
+Generate an image	生成一张图片
+Generate image ($size): $prompt	生成图片（$size）：$prompt
+Generation failed: ${e.message ?: e.javaClass.simpleName}	生成失败：${e.message ?: e.javaClass.simpleName}
+Get a key	获取密钥
+Google backup does not include RaikaAI. Export your chats here before you change phones.	Google 备份不包含 RaikaAI。换手机前先在这里导出聊天。
+Greeting	开场白
+Greeting (first message)	开场白（第一条消息）
+Greeting (first message, optional)	开场白（第一条消息，可选）
+Hardware Acceleration Target	硬件加速目标
+Hardware Target	硬件目标
+Hide	隐藏
+Hide output	隐藏输出
+Hide tools	隐藏工具
+Higher values increase randomness and creativity; lower values make output focused and deterministic.	值越高越随机、越有创意；越低越聚焦、越确定。
+How characters know you	角色怎么认识你
+How long to wait for a provider before giving up. Raise it if long replies get cut off (some proxies ask for 5 to 10 minutes, especially for Claude).	等提供方响应最多等多久，超时就放弃。长回复被截断时可以调大（有的代理要 5 到 10 分钟，Claude 尤其明显）。
+Icon	图标
+Image generation failed: ${t.message ?: t.javaClass.simpleName}	图片生成失败：${t.message ?: t.javaClass.simpleName}
+Image model ID (optional)	图片模型 ID（可选）
+Import	导入
+Import .md	导入 .md
+Import character	导入角色
+Input	输入
+Install update	安装更新
+Installed	已安装
+Invalid JSON format	JSON 格式不对
+Keep Screen Awake	保持屏幕常亮
+Keep disabled	保持禁用
+Leave empty for none	留空表示不用
+Lets reasoning models think first. Thoughts show as collapsible cards.	让推理模型先想一想。思考过程显示成可折叠的卡片。
+Linux Environment not installed	还没安装 Linux 环境
+Linux command	Linux 命令
+LiteRT-LM (OpenCL / NEON)	LiteRT-LM（OpenCL / NEON）
+Load Model First to Benchmark	先加载模型再测速
+Load into Memory	加载到内存
+Load models	加载模型
+Local	本机
+Local API	本地 API
+Logs	日志
+Logs cleared	日志已清空
+Logs copied to clipboard	日志已复制到剪贴板
+MCP '${server.name}': ${e.message}	MCP「${server.name}」：${e.message}
+MCP discovery failed: ${e.message}	MCP 发现失败：${e.message}
+MCP tool '${tool.name}' failed: ${e.message}	MCP 工具「${tool.name}」失败：${e.message}
+Manage Characters	管理角色
+Manual compact failed: ${t.message}	手动压缩失败：${t.message}
+Maximize code	最大化代码
+Minimize code	最小化代码
+Model Context Protocol & External Tools	模型上下文协议与外部工具
+Models	模型
+More	更多
+Move	移动
+Move to Folder	移动到文件夹
+Move to folder	移动到文件夹
+My tools	我的工具
+Name	名称
+New chat	新对话
+New conversation	新对话
+New skill	新技能
+New tab	新标签页
+No MCP servers yet	还没有 MCP 服务器
+No browser available	没有可用的浏览器
+No camera app available	没有可用的相机应用
+No characters found	没找到角色
+No conversation history	没有对话历史
+No log records found	没有日志记录
+No matching chats found	没找到匹配的对话
+No models available	没有可用的模型
+No models installed	还没安装模型
+No speech recognition activity found, falling back to on-device audio recording: ${e.message}	没找到语音识别服务，改用本机录音：${e.message}
+No user message to regenerate.	没有可重新生成的用户消息。
+Normal	正常
+Not now	现在不
+One-Tap Sampler Presets	一键采样预设
+Open	打开
+Open Link	打开链接
+Open Menu	打开菜单
+Open Source & Technology	开源与技术
+Open menu	打开菜单
+Open settings	打开设置
+OpenAI Server	OpenAI 服务器
+Options	选项
+Output	输出
+Parameters	参数
+Paste	粘贴
+Paste character JSON (Character Card v2)	粘贴角色 JSON（Character Card v2）
+Permanently remove all chat sessions and saved messages	永久删除所有聊天会话和已保存的消息
+Permission	权限
+Persona '$newName' created!	角色「$newName」已创建！
+Personality (Optional)	性格（可选）
+Phone language	手机语言
+Phone storage in Linux	Linux 里的手机存储
+Photo and camera input for models that can see (e.g. Gemma 4 E2B/E4B).	给能看图的模型（如 Gemma 4 E2B/E4B）用的照片和相机输入。
+Pinned model	固定模型
+Plugins	插件
+Plugins add abilities · Skills add instructions	插件加能力 · 技能加指令
+Port	端口
+Precise	精确
+Prevents device display from sleeping during generation	生成时不让屏幕休眠
+Preview	预览
+Preview HTML	预览 HTML
+Price for $model	$model 的价格
+Profile photo preview	头像预览
+Prompt Template	提示词模板
+Provider	提供方
+Publish failed	发布失败
+Publish to Community	发布到社区
+Publishing…	正在发布…
+Pure Black (OLED)	纯黑（OLED）
+Python (OpenAI)	Python（OpenAI）
+Queue message	排队等待发送
+Quickly switch generation balance depending on your use case.	按你的使用场景快速切换生成偏好。
+Quiet	安静
+RaikaAI Android	RaikaAI Android
+RaikaAI, your assistant: chat, research, code and the Linux workspace.	RaikaAI，你的助手：聊天、查资料、写代码，还有 Linux 工作区。
+Raw Text (Plain Prompt)	原始文本（纯提示词）
+Re-check	再检查
+Re-check port	再检查端口
+Reasoning / Thinking Mode	推理 / 思考模式
+Reconnect	重新连接
+Reinstalling the Linux environment…	正在重装 Linux 环境…
+Reinstalls a fresh Alpine: removes installed packages and settings in the sandbox	重装一个全新的 Alpine：沙箱里装的包和设置都会被删掉
+Remembers older turns of long chats and recalls them when relevant.	记住长对话里较早的轮次，需要时再调出来。
+Remote container follow-up stream failed: ${e.message}	远程容器后续流中断：${e.message}
+Remote generation failed: ${e.message ?: e.javaClass.simpleName}	远程生成失败：${e.message ?: e.javaClass.simpleName}
+Remote models	远程模型
+Remote usage	远程用量
+Remove	移除
+Remove from queue	从队列移除
+Remove photo	移除照片
+Rename	重命名
+Rename Chat	重命名对话
+Renders <thought> scratchpad blocks inside expandable reasoning accordions.	把 <thought> 草稿块显示在可展开的推理折叠卡里。
+Reply timeout	回复超时
+Reset	重置
+Reset Formatting to Auto-Detect	重置为自动检测格式
+Reset Linux environment	重置 Linux 环境
+Reset Linux environment?	重置 Linux 环境？
+Reset Sampler to Recommended Defaults	把采样器重置为推荐默认值
+Reset to default	重置为默认
+Reset usage	重置用量
+Resolve & Download	解析并下载
+Restricts sampling to the top K highest probability tokens.	把采样限制在概率最高的 K 个 token 内。
+Retry	重试
+Retry download	重新下载
+Review imported skill	查看导入的技能
+Roleplay and your own characters	角色扮演和你的自建角色
+Roleplay chat	角色扮演聊天
+Roleplay mode	角色扮演模式
+Run	运行
+Run Speed Test (${settings.backend})	跑测速（${settings.backend}）
+Run in Linux Environment?	在 Linux 环境里运行？
+Run on this phone, or through a provider	在这台手机上跑，还是通过提供方跑
+Running Benchmark...	正在测速…
+Runtime Engine	运行引擎
+SHA-256 checksum (optional)	SHA-256 校验和（可选）
+Sampling	采样
+Sampling, context and prompt format	采样、上下文和提示词格式
+Save	保存
+Save Character	保存角色
+Save Skill	保存技能
+Save code file	保存代码文件
+Save to this phone	保存到这台手机
+Saved	已保存
+Scenario (Optional)	场景（可选）
+Search	搜索
+Search Image	搜图
+Search characters	搜索角色
+Search characters…	搜索角色…
+Search conversations…	搜索对话…
+Search image	搜图
+Search languages	搜索语言
+Searches the web, reads the top pages, and answers to the point with tappable [1] citations.	上网搜索、读排名靠前的页面，用可点的 [1] 引用给出简要回答。
+Select Model File	选择模型文件
+Select image	选择图片
+Selected	已选
+Send	发送
+Send now	立即发送
+Send on Enter Key	按回车发送
+Send to Chat	发送到聊天
+Sending…	正在发送…
+Serve the on-device model to other apps (OpenAI-compatible)	把本机模型提供给其他应用调用（兼容 OpenAI）
+Server URL	服务器地址
+Settings	设置
+Share	分享
+Short Description	简介
+Show ${tools.size} tools	显示 ${tools.size} 个工具
+Show Tokens Per Second	显示每秒 token 数
+Show output	显示输出
+Skill Name	技能名称
+Skill saved successfully	技能保存成功
+Skills & Plugins	技能与插件
+Skills (${skills.count { it.isEnabled }}/${skills.size})	技能（${skills.count { it.isEnabled }}/${skills.size}）
+Skills are short Markdown instructions added to the prompt while on. Tap one to read its SKILL.md. Toggle from chat with /skills <name>.	技能是开启时加进提示词里的简短 Markdown 指令。点一下看它的 SKILL.md。在聊天里用 /skills <名称> 开关。
+Snippet copied to clipboard	片段已复制到剪贴板
+Source	来源
+Speech intent failed, fallback to audio: ${e.message}	语音识别失败，改用录音：${e.message}
+Speed Benchmark	速度测试
+Start a new chat and it will show up here.	开一个新对话，它就会出现在这里。
+Stop	停止
+Stop (^C)	停止（^C）
+Stop listening	停止聆听
+Stop program	停止程序
+Submits composer prompt immediately when pressing Enter	按回车就立刻把输入框的内容发出去
+Summarizes earlier turns before the context fills up, so long chats keep working.	上下文快满时会先总结之前的轮次，让长对话能接着用。
+System Instructions & Directives	系统指令与要求
+System Prompt	系统提示词
+System prompt	系统提示词
+Tags, comma-separated	标签，用逗号分隔
+Target Architecture	目标架构
+Temperature	温度
+Terminal	终端
+Test	测试
+Test: ${tool.name}	测试：${tool.name}
+Text-to-speech error (code $result)	语音朗读出错（代码 $result）
+Text-to-speech isn't available. Check Settings → Text-to-speech output on your phone.	没法做文字转语音。在手机「设置 → 文字转语音输出」里检查一下。
+The model stopped after thinking and gave no answer.	模型思考完就没给回答。
+The provider cut the reply at its length limit.	提供方把回复截断在长度上限了。
+Theme Mode	主题模式
+Thinking	思考
+This deletes all saved chats, including roleplay chats. This can't be undone.	这会删掉所有已保存的聊天，包括角色扮演聊天，删了没法恢复。
+This skill is disabled by default. Enabling it injects the instructions above into the AI prompt. Only enable skills from sources you trust.	这个技能默认是关闭的。开启后会把上面的指令注入 AI 的提示词。只开启你信得过的来源的技能。
+This will permanently delete '${deleteTarget?.title}'.	这会永久删除「${deleteTarget?.title}」。
+This will permanently delete all saved conversations on your device. This action cannot be undone.	这会永久删除你这台设备上所有已保存的对话，删了没法恢复。
+Time to First Token (TTFT)	首字耗时（TTFT）
+Title	标题
+Tokens Generated	生成的 token 数
+Tool details in chat	在聊天里显示工具细节
+Top-K Sampling	Top-K 采样
+Top-P (Nucleus Sampling)	Top-P（核采样）
+Total Saved Messages	已保存消息总数
+Translate	翻译
+Translate engine	翻译引擎
+Translate greetings automatically	自动翻译开场白
+Translate to	翻译成
+Trending	热门
+Try a different search term or filter.	换个搜索词或筛选条件试试。
+Try again	再试一次
+Unload	卸载模型
+Unsupported or empty document. Text files only (txt, md, csv, json, code).	不支持或空的文档。只支持文本文件（txt、md、csv、json、代码）。
+Untitled Chat	未命名对话
+Update check failed: ${st.message}	检查更新失败：${st.message}
+Use Model	使用该模型
+Use true #000000 backgrounds in dark theme	深色主题下用纯 #000000 背景
+Verified LiteRT Catalog	LiteRT 官方验证目录
+Version ${r.version} is available	有新版 ${r.version}
+Version ${st.release.version} is downloaded and verified.	已下载并校验 ${st.release.version}。
+Vision	视觉
+Web Search	联网搜索
+Web: ${item.title}	网页：${item.title}
+What Raika can do and what it remembers	Raika 能做什么、记得什么
+What this skill specializes in...	这个技能擅长什么…
+Who they are, how they talk and act. e.g. You are Furina, the former Hydro Archon...	他们是谁、怎么说话和行动。例如：你是芙宁娜，前任水神……
+Write detailed instructions on how the AI should format answers, guidelines, and expertise...	详细写 AI 该怎么组织回答、有什么规则、擅长什么……
+You have the latest version (v${BuildConfig.VERSION_NAME}).	已经是最新版（v${BuildConfig.VERSION_NAME}）。
+Your chats, characters and Linux files are kept.	你的聊天、角色和 Linux 文件都会保留。
+Your profile	你的资料
+cURL (Terminal)	cURL（终端）
+e.g. A quiet night in Penacony's dreamscape...	例如：匹诺康尼梦境里安静的夜晚…
+e.g. Furina, Science Tutor	例如：芙宁娜、科学老师
+e.g. Gentle, soft-spoken, warm, slightly shy...	例如：温柔、声音轻、暖、有点害羞…
+e.g. Hello! How can I assist you today?	例如：你好！今天有什么我能帮你的？
+e.g. Hello! How can I assist you with code today?	例如：你好！今天要帮你写什么代码？
+e.g. Kotlin Jetpack Architect	例如：Kotlin Jetpack 架构师
+edit_file failed: ${e.message}	edit_file 失败：${e.message}
+find character	查找角色
+not found	没找到
+provider limit	提供方上限
+read_file failed: ${e.message}	read_file 失败：${e.message}
+work, idea, todo	工作、想法、待办
+write_file failed: ${e.message}	write_file 失败：${e.message}
+•••••••• (saved)	••••••••（已保存）
+$baseTitle (Branch)	$baseTitle（分支）
+$knowledgeCount documents	$knowledgeCount 个文档
+$mcpCount MCP tools	$mcpCount 个 MCP 工具
+$relPath (${files.size})	$relPath（${files.size}）
+${allPersonas.size} available	可用 ${allPersonas.size} 个
+${doc.chunkCount} chunks \u00b7 ${doc.charCount / 1024} KB \u00b7 $addedStr	${doc.chunkCount} 个片段 \u00b7 ${doc.charCount / 1024} KB \u00b7 $addedStr
+${fmt(used)} of ${fmt(windowTokens)} tokens	${fmt(used)} / ${fmt(windowTokens)} token
+${formatContextTokens(currentTokens)} ($currentTokens)	${formatContextTokens(currentTokens)}（$currentTokens）
+${pct.toInt()}% used	已用 ${pct.toInt()}%
+${srv.name} ($n tools)	${srv.name}（$n 个工具）
+${tool.name} (declined)	${tool.name}（已拒绝）
+%.1f GB Free	%.1f GB 可用
+100% On-Device AI & OpenAI API Bridge	100% 端侧 AI & OpenAI API 桥接
+16K Deep	16K 深度
+1K Fast	1K 快速
+2K Standard	2K 标准
+32K Max	32K 最大
+4K Extended	4K 扩展
+8K Long	8K 长文本
+API Integration Snippets	API 接入示例
+About RaikaAI	关于 RaikaAI
+Action	操作
+Active skills: 	已启用的技能：
+Add $name (declined)	添加 $name（已拒绝）
+Add $name (discovery failed)	添加 $name（发现失败）
+Add to chat	添加到聊天
+All scheduled reminders have been cancelled.	所有定时提醒都已取消。
+Alpine via PRoot (no root)	Alpine（通过 PRoot，免 root）
+Always allowed (${list.size}):	始终允许（${list.size} 项）：
+Always allowed: (none)	始终允许：无
+Always-allow list cleared. All non-trivial commands ask approval again (YOLO aside).	已清空始终允许列表。之后所有非简单命令都要重新审批（YOLO 模式除外）。
+Answer with fresh web results	用最新联网结果回答
+Ask before commands, or run them automatically	命令执行前询问，或自动执行
+Ask before each command	每条命令执行前都询问
+Ask: Raika asks before each Linux command	询问：每跑一条 Linux 命令前都问一下
+Audio	音频
+Auto-Detect (Based on Model Name)	自动检测（按模型名）
+Auto: bubbles in roleplay, classic everywhere else	自动：角色扮演用气泡，其他都用经典
+Auto: commands run without asking; destructive ones are blocked	自动：命令不问直接跑，破坏性的会被拦住
+Auto: run without asking	自动：不问直接跑
+BUILT-IN	内置
+Backup & Export	备份与导出
+Benchmark failed	测速失败
+Blazing Fast	极速
+Blocked	已拦截
+Blocked by policy (destructive / untrusted source).	被策略拦截（破坏性或来源不可信）。
+Bubbles: replies in bubbles with the character's photo	气泡：用角色照片的气泡回复
+Built with Jetpack Compose Material 3, Google AI Edge LiteRT-LM, Ktor Server CIO, and OkHttp.	用 Jetpack Compose Material 3、Google AI Edge LiteRT-LM、Ktor Server CIO 和 OkHttp 构建。
+Built-in	内置
+By Name (A-Z)	按名称（A-Z）
+By Name (Z-A)	按名称（Z-A）
+By Time (Newest)	按时间（最新）
+By Time (Oldest)	按时间（最早）
+CODE & CONTEXT	代码与上下文
+CPU Cores / ABI	CPU 核心 / ABI
+Camera	相机
+Cancelled.	已取消。
+Change photo	更换照片
+Character will remember your profile	角色会记住你的资料
+Chipset / SoC	芯片 / SoC
+Choose photo	选择照片
+Choose photo (optional)	选择照片（可选）
+Classic: flat replies, best for the agent and code	经典：平铺回复，适合智能体和写代码
+Clear cached history or delete all stored local conversations	清空缓存的历史，或删掉本机保存的所有对话
+Collapse ($totalLines lines)	收起（$totalLines 行）
+Compaction off-template, retrying once without tools	压缩模板对不上，去掉工具重试一次
+Compare challenger unavailable.	对比的挑战者模型不可用。
+Compatible with Character Card v2 and RaikaAI persona schemas	兼容 Character Card v2 和 RaikaAI 的角色格式
+Configured	已配置
+Connected MCP servers: 	已连接的 MCP 服务器：
+Context Allocation	上下文分配
+Couldn't translate: ${translation.error}	翻译失败：${translation.error}
+Create a character on this phone	在这台手机上创建角色
+Custom Persona	自定义角色
+Daemon #$id stopped.	守护进程 #$id 已停止。
+Dark	深色
+Dark theme enabled	已启用深色主题
+Data Management	数据管理
+Delete failed	删除失败
+Deleted ${f.name}	已删除 ${f.name}
+Device	设备
+Direct what happens next	指定接下来发生什么
+Discover	发现
+Documents Raika can search	Raika 能搜索的文档
+Downloads the Alpine minirootfs (~3 MB). proot ships inside the app and can be removed anytime.	下载 Alpine 迷你 rootfs（约 3 MB）。proot 随应用内置，随时可以删掉。
+ERROR:	错误：
+Edit file /workspace/$path	编辑文件 /workspace/$path
+Edit generation failed	编辑生成失败
+Edited	已编辑
+Embedded OpenAI-Compatible Server	内置的 OpenAI 兼容服务器
+Enter a Hugging Face repo URL, direct file link, or model ID. For example:	填 Hugging Face 仓库地址、直链或模型 ID。例如：
+Error setting up TextToSpeech	初始化文字转语音出错
+Explain quantum computing in three simple bullet points.	用三条简单的要点解释量子计算。
+Export All Chats	导出所有聊天
+Export All Conversations	导出所有对话
+Export Conversation	导出对话
+Export all conversations to Markdown or JSON for safekeeping	把所有对话导出成 Markdown 或 JSON 备份
+Extended Cloud / Remote Window (128K)	扩展云端 / 远程窗口（128K）
+Failed to copy audio URI	复制音频地址失败
+Failed to create TextToSpeech instance	创建文字转语音实例失败
+Failed to destroy recognizer	销毁语音识别器失败
+Failed to fetch the page. Check the URL or your internet connection.	抓取页面失败。检查网址或网络连接。
+Failed to import model file	导入模型文件失败
+Failed to save file	保存文件失败
+Failed to save persona avatar	保存角色头像失败
+Failed to shutdown TTS	关闭文字转语音失败
+Failed to speak utterance	朗读失败
+Failed to stage attachment	准备附件失败
+Failed to start speech recognizer, using intent fallback	启动语音识别失败，改用系统备选方式
+Failed to stop TTS	停止文字转语音失败
+Failed to stop listening	停止聆听失败
+Fast	快速
+Fast & Smooth	快速流畅
+Fast: on-device translator, under a second. Downloads a ~30 MB pack per language once. Falls back to the model for languages it lacks.	快速：本机翻译引擎，1 秒内出结果。每种语言首次会下载约 30 MB 语言包。缺少的语言改用模型处理。
+Free space	可用空间
+Full access: commands and MCP tools run without asking; destructive commands still ask once	完全访问：命令和 MCP 工具直接跑，破坏性命令仍会问一次
+Full: output and file contents shown open	完整：输出和文件内容直接展开
+Good	良好
+Greeting: 	开场白：
+Hardware Diagnostics	硬件诊断
+Hello	你好
+Hello!	你好！
+Hi, I'm Raika. What are we working on?	你好，我是 Raika。我们今天做点什么？
+Hide roleplay details & sampler	隐藏角色扮演细节和采样器
+Host a local HTTP /v1 endpoint on your Wi-Fi network for VS Code Continue, OpenWebUI, and third-party apps.	在你的 Wi-Fi 里开一个本地 HTTP /v1 接口，给 VS Code Continue、OpenWebUI 和第三方应用用。
+I understand it will be public	我明白这会公开
+Image Generation Model	绘图模型
+Image URL	图片地址
+Image generation failed	图片生成失败
+Image generation needs Remote Provider mode (e.g. OpenRouter).	生成图片需要用远程提供方模式（如 OpenRouter）。
+Image tool	图片工具
+Image tool call failed	图片工具调用失败
+Import & Export JSON	导入 / 导出 JSON
+Import failed	导入失败
+Import from Device	从设备导入
+Import from Hugging Face / URL	从 Hugging Face / 网址导入
+Imported $name	已导入 $name
+Install Alpine	安装 Alpine
+Install or reset the Linux environment	安装或重置 Linux 环境
+Installed Models (${installedModels.size})	已安装的模型（${installedModels.size}）
+Installed packages (npm -g, apk) and files outside /workspace are deleted.	已安装的包（npm -g、apk）和 /workspace 以外的文件都会被删掉。
+Instructions preview:	指令预览：
+Invalid URL. Example: https://example.com/article	网址不对。例如：https://example.com/article
+Knowledge	知识
+Last Crash Report	上次崩溃报告
+Let the character keep going	让角色继续
+Lets Raika work in your phone folders, not just /workspace. Needs all-files access.	让 Raika 能在你手机的文件夹里干活，不只是 /workspace。需要「所有文件访问」权限。
+Light	浅色
+Light theme enabled	已启用浅色主题
+Lines ${res.startLine}-${res.endLine} of ${res.totalLines}	第 ${res.startLine}-${res.endLine} 行，共 ${res.totalLines} 行
+Linux Environment removed (workspace kept).	Linux 环境已移除（workspace 保留）。
+Linux commands	Linux 命令
+Linux commands and MCP tools run without asking (destructive commands still ask once).	Linux 命令和 MCP 工具不问直接跑（破坏性命令仍会问一次）。
+Linux commands run without asking (destructive ones stay blocked).	Linux 命令不问直接跑（破坏性的仍然拦住）。
+Linux tools	Linux 工具
+Linux workspace	Linux 工作区
+Linux workspace: not installed.	Linux 工作区：未安装。
+List commands	列出命令
+Live HTTP Server Logs	HTTP 服务器实时日志
+Local pass produced thinking-only output; retrying once without thinking	本机这轮只输出了思考内容，关掉思考重试一次
+MCP server	MCP 服务器
+MCP tool '${call.name}' not found on any enabled server	在任何已启用的服务器上都找不到 MCP 工具「${call.name}」
+MCP tool '${tool.name}' denied by user	用户拒绝了 MCP 工具「${tool.name}」
+MCP tools	MCP 工具
+MCP: ${tool.name} (${tool.serverName})	MCP：${tool.name}（${tool.serverName}）
+Memory files	记忆文件
+Messages	消息
+Mine	我的
+Model	模型
+Model ID for /v1/images/generations (e.g. an OpenRouter image model). Leave empty to use the active chat model.	给 /v1/images/generations 用的模型 ID（比如 OpenRouter 的绘图模型）。留空就用当前聊天模型。
+Model: your current chat model. More natural for roleplay, but slower.	模型：用当前聊天模型。角色扮演更自然，但慢一些。
+Moderate	中等
+Multiple LiteRT files were found in repo '${result.repoId}'. Please select one to download:	仓库「${result.repoId}」里找到多个 LiteRT 文件，请选一个下载：
+No HTTP requests received yet. Start the server and send requests from VS Code or curl.	还没收到 HTTP 请求。启动服务器，然后从 VS Code 或 curl 发请求。
+No artifacts yet. Ask the assistant to build something and it will appear here.	还没有作品。让助手做点东西，就会出现在这里。
+No daemon #$id.	没有守护进程 #$id。
+No documents yet. Import one to get started.	还没有文档，先导入一份吧。
+No messages	没有消息
+No model found to regenerate response.	找不到用来重新生成的模型。
+No on-device model found. Please download a model or switch to Remote Provider.	没找到本机模型。请下载一个模型，或切换到远程提供方。
+No on-device model selected or found.	没有选中或找到本机模型。
+No remote requests yet	还没有远程请求
+No single skill matches \"$arg\". Type `/skills` to see the list.	没有匹配「$arg」的技能。输入 /skills 查看列表。
+No skills installed. Add one from the Skills screen.	还没装技能。去「技能」页面加一个。
+No such entry: `$what`. See /permission for the list.	没有这一项：$what。用 /permission 看列表。
+No translation returned	没有返回译文
+Normal: tap a card to see its output	常规：点卡片看它的输出
+Not connected	未连接
+Not connected yet	还没连接
+Nothing to retry yet.	还没有可重试的内容。
+ON-DEVICE	本机
+Off	关
+Off: characters can also use the agent tools (code, terminal, web). Longer prompts, slower replies.	关：角色也能用智能体工具（代码、终端、联网）。提示词更长，回复更慢。
+Official mobile-quantized models tested for high token generation speeds.	官方移动端量化模型，专门测过生成速度。
+Offline models downloaded and stored in app sandbox.	离线模型下载后存在应用沙箱里。
+On this phone	在这台手机上
+On-Device LLM Speed Benchmark	端侧大模型速度测试
+On: when a character is selected, only the character card and your profile are sent. Faster replies; no code, tools or web.	开：选了角色时只发角色卡和你的资料。回复更快，没有代码、工具和联网。
+Open ${f.name}	打开 ${f.name}
+Permission: **Ask**. Raika asks before each Linux command.	权限：**询问**。每跑一条 Linux 命令前 Raika 都会问。
+Permission: **Auto**. Linux commands run without asking; destructive ones stay blocked.	权限：**自动**。Linux 命令不问直接跑；破坏性的会被拦住。
+Permission: **Full access**. Nothing is blocked; destructive commands ask once.	权限：**完全访问**。什么都不拦；破坏性命令会问一次。
+Photos	照片
+Pick a local .litertlm / .task file	选一个本地的 .litertlm / .task 文件
+Pick a model before pinning.	先选个模型再固定。
+Pick an image model in the Models tab first.	请先到「模型」页选一个绘图模型。
+Please configure Remote Base URL and select a model in Models tab.	请先配置远程 Base URL，并在「模型」页选一个模型。
+Please download or select a model first to run the benchmark.	先下载或选一个模型再测速。
+Preparing tool call	正在准备工具调用
+Preview /workspace in the browser	在浏览器里预览 /workspace
+Preview server stopped.	预览服务器已停止。
+Preview: $entryFile	预览：$entryFile
+Profile	资料
+Prompt Template Format	提示词模板格式
+Public character	公开角色
+Publish	发布
+Publish a character	发布角色
+Question	问题
+Quick side question; not saved to the chat	临时插一个问题；不会存进对话
+Quiet: one line per command or file	安静：每条命令或文件只显示一行
+REMOTE PROVIDER	远程提供方
+Raika asks before MCP calls in Ask and Auto modes.	在「询问」和「自动」模式下，MCP 调用前 Raika 会问你。
+Raika asks before each Linux command.	每跑一条 Linux 命令前 Raika 都会问。
+Ran	已运行
+Read	读取
+Ready	就绪
+Ready to host on local Wi-Fi	已准备好在本机 Wi-Fi 上提供服务
+Ready to receive API calls	已就绪，可以接收 API 调用
+Recent	最近
+Regen generation failed	重新生成失败
+Regenerate the last reply	重新生成上一条回复
+Remembered	已记住
+Remote Provider URL or model ID is not configured.	远程提供方的地址或模型 ID 还没配置。
+Remote container call skipped: environment not ready	跳过远程容器调用：环境没准备好
+Remote generation failed	远程生成失败
+Remote model returned an empty response. Please try again.	远程模型返回了空回复，请再试一次。
+Replaced ${res.occurrences} occurrence(s) in /workspace/${res.path}	在 /workspace/${res.path} 里替换了 ${res.occurrences} 处
+Requesting approval	正在请求批准
+Resolving Hugging Face...	正在解析 Hugging Face…
+Run a shell command in /workspace	在 /workspace 里跑一个 shell 命令
+Runs inside the Alpine environment over stdio. Install the runtime first if needed (apk add nodejs npm).	通过 stdio 在 Alpine 环境里运行。需要的话先装运行时（apk add nodejs npm）。
+SHA-256 must be 64 hexadecimal characters.	SHA-256 必须是 64 位十六进制字符。
+Sample code to connect external developer tools and scripts to this device.	用这些示例代码把外部开发工具和脚本连到这台设备。
+Save a fact about you to Raika's memory	把关于你的一件事存进 Raika 的记忆
+Saved ${res.bytes} bytes (${res.lines} lines) to /workspace/${res.path}	已保存 ${res.bytes} 字节（${res.lines} 行）到 /workspace/${res.path}
+Saved to Download/RaikaAI/$name	已保存到 Download/RaikaAI/$name
+Saved to Downloads/RaikaAI/Skills/${exported.name}	已保存到 Downloads/RaikaAI/Skills/${exported.name}
+Schedule a notification	安排一个通知
+Searching the web	正在联网搜索
+Searching the web for \"$contextualQuery\"...	正在网上搜「$contextualQuery」…
+Select Model	选择模型
+Sending creates a new branch; the earlier reply stays available with the < > arrows.	发送会新建一个分支；之前的回复还能用 < > 箭头切回去。
+Server	服务器
+Server Running ($requestCount requests)	服务器运行中（已处理 $requestCount 个请求）
+Server Stopped	服务器已停止
+Server running	服务器运行中
+Server: ${server.name}	服务器：${server.name}
+Serving :$it	正在服务 :$it
+Set an API key above.	在上面填 API 密钥。
+Set price	设置价格
+Set the Remote Base URL and select a model first.	先填远程 Base URL 并选一个模型。
+Share ${f.name}	分享 ${f.name}
+Share Image	分享图片
+Share Message	分享消息
+Shared with everyone in the Community catalog after a quick review. For characters that stay on your phone, use Local in Mine.	过了快速审核后会分享给社区目录里的所有人。只想留在手机上的角色，用「我的」里的本地。
+Show all $totalLines lines	显示全部 $totalLines 行
+Show context breakdown	查看上下文明细
+Special Token Schema Preview	特殊 token 格式预览
+Special token wrapping used to structure system instructions and conversation turns.	用来组织系统指令和对话轮次的特殊 token 包装。
+Special user focus:	用户特别关注：
+SpeechRecognizer error: $error	语音识别出错：$error
+Start a fresh chat	开一个新对话
+Stays on this phone and is never shared. To share it later, tap the upload icon on its card.	只留在手机上，不会分享出去。以后想分享，点卡片上的上传图标。
+Streamable HTTP. Tokens are stored encrypted on the device.	Streamable HTTP。密钥加密存在设备上。
+Summarize earlier turns to free context	总结之前的轮次，腾出上下文
+Summary	摘要
+Switch the model	切换模型
+Talk to the narrator, out of character	跟叙述者说话（出戏）
+Tap a model to change its price.	点一个模型改它的价格。
+Tap a model to enter its price per 1M tokens (free or subscription proxies can stay unpriced).	点一个模型，填它每 100 万 token 的价格（免费或订阅制的代理可以留空）。
+Temp: ${persona.temperature}	温度：${persona.temperature}
+Term $num	终端 $num
+Term 1	终端 1
+Terminal helper missing from this build (libraikapty.so).	这个安装包里缺少终端组件（libraikapty.so）。
+Terminal not ready. Install it from Terminal in the sidebar (or /env install), then retry.	终端还没准备好。从侧栏的「终端」里安装（或 /env install），然后重试。
+Test inference throughput (TTFT, decode tok/s, GPU vs CPU) directly on your hardware.	直接在这台设备上测推理速度（首字耗时、解码 tok/s、GPU 对比 CPU）。
+TextToSpeech init failed with status: $status	文字转语音初始化失败，状态：$status
+TextToSpeech initialized successfully	文字转语音初始化成功
+The AI wants to run this command in the Alpine sandbox (files limited to /workspace):	AI 想在 Alpine 沙箱里跑这条命令（只能碰 /workspace 里的文件）：
+The model returned no answer. Try turning off Thinking or rephrasing.	模型没给出回答。试试关掉「思考」或换个说法。
+The on-device rootfs uses an old format. Press Update to reinstall it (downloads ~3 MB, /workspace is kept).	本机 rootfs 是旧格式。点「更新」重装一下（下载约 3 MB，/workspace 保留）。
+The reply stopped early (connection ended before it finished).	回复中途断了（连接在写完之前就断了）。
+The saved token will be removed.	已保存的密钥会被移除。
+This folder is empty. Import a file or ask the AI to save results here.	这个文件夹是空的。导入一个文件，或者让 AI 把结果存到这里。
+This provider doesn't report the context window for $modelId. The default is used; set it manually below if needed.	这个提供方不报 $modelId 的上下文窗口，先用默认值；需要的话在下面手动填。
+Thought Process	思考过程
+Tokens come from the provider when it reports them; ~ marks estimates. 	提供方报了 token 数就用它报的；带 ~ 的是估算值。
+Tool	工具
+Tool '${call.name}' is not available on any enabled MCP server. 	已启用的 MCP 服务器里都没有工具「${call.name}」。
+Tools	工具
+Top-K: ${persona.topK}	Top-K：${persona.topK}
+USD per 1 million tokens, from your provider's pricing page.	每 100 万 token 的美元价格，照你提供方的价目页填。
+Ultra Large Context Window (${formatContextTokens(currentTokens)})	超长上下文窗口（${formatContextTokens(currentTokens)}）
+Unable to publish character	无法发布角色
+Untitled skill	未命名技能
+Update Alpine	更新 Alpine
+Usage: /btw <question>	用法：/btw <问题>
+Usage: /env install | /env wipe	用法：/env install | /env wipe
+Usage: /killdaemon <id> (see /daemons)	用法：/killdaemon <id>（看 /daemons）
+Usage: /permission allow <command>	用法：/permission allow <命令>
+Usage: /permission ask | auto | full | allow <command> | forget <n> | clear	用法：/permission ask | auto | full | allow <命令> | forget <n> | clear
+Usage: /remember <fact about you>	用法：/remember <关于你的事>
+Usage: /run <shell command>  (example: /run ls /workspace)	用法：/run <shell 命令>（例如：/run ls /workspace）
+Usage: /verbose <shell command>	用法：/verbose <shell 命令>
+Voice Prompt	语音提示词
+Wait until the current reply finishes; the on-device model answers one thing at a time.	等当前回复写完；本机模型一次只答一件事。
+Wait until the reply finishes	等回复写完
+Web results	网页结果
+Web search	联网搜索
+Web search: on (results are added to your context).	联网搜索：开（结果会加到上下文里）。
+Workspace not installed	工作区还没安装
+Write	写入
+Write file /workspace/$path (${content.lines().size} lines)	写文件 /workspace/$path（${content.lines().size} 行）
+Wrote	已写入
+[Reply interrupted by the user before any output]	[回复在输出前被用户打断]
+_No instructions._	没有指令。
+timed out	超时
+tts.speak returned non-success code: $result	tts.speak 返回了失败码：$result
+web search	联网搜索
+Add '&' to keep a server running (npm run dev &)	加个 '&' 让服务器常驻后台（npm run dev &）
+Copied from your local character. Its photo stays on your phone, so pick a public image with Search image below. Check the text before publishing.	复制自你本机的角色。它的照片只留在你手机上，所以在下面用「搜图」选一张公开图片。发布前核对一下文字。
+The translate button on replies and greetings uses the engine chosen in Settings. Only what you see changes; the chat stays in its original language.	回复和开场白上的翻译按钮用的是设置里选的引擎。只有你看到的内容会变，聊天本身还是原来的语言。
+RaikaAI local server	RaikaAI 本地服务器
+Background work	后台工作
+Downloading Model: $name	正在下载模型：$name
+Model Download Complete	模型下载完成
+Model $name is ready for offline use.	模型 $name 已可用于离线使用。
+Failed to Download $name	下载 $name 失败
+RaikaAI Reminder	RaikaAI 提醒
+Download failed	下载失败
+Failed to start service	启动服务失败
+Blocked non-public URL: ${e.message}	拦截了非公开地址：${e.message}
